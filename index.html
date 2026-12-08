@@ -133,7 +133,7 @@
                 <span class="categoria">Calzado</span>
                 <h3>Zapatillas Speed Run</h3>
                 <p>Zapatillas deportivas con suela
-                   antideslizante y gran comodidad.. Del 36 al 45.</p>
+                   antideslizante y gran comodidad. Del 36 al 45.</p>
                 <span class="precio">$125.000</span>
                 <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
               </div>
@@ -166,8 +166,53 @@
         </div>
     </section>
 
-  <!-- Seccion de contacto: -->
+  <!-- Seccion de contacto:  -->
       <section id="contacto" class="contenedor contacto">
+        
+    <!-- FORMULARIO DE CONTACTO --> 
+        <div class="formulario-contacto">
+
+            <h3>Envianos tu consulta</h3>
+
+            <form action="https://formspree.io/f/mzegzewr"
+                  method="POST">
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ingresá tu nombre"
+                        required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="email">Correo electrónico</label>   
+                    <input type="email"
+                        id="email"
+                        name="email"
+                        placeholder="ejemplo@gmail.com"
+                        required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="mensaje">Mensaje  </label>
+                    <textarea id="mensaje"
+                              name="mensaje"
+                              rows="6"
+                              placeholder="Escribí tu consulta..."
+                              required>
+                    </textarea>
+                </div>
+                <button type="submit" class="boton">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Enviar mensaje
+                </button>
+            </form>
+        </div>
+    <!-- TERMINA EL FORMULARIO -->
+
+    <!-- ================= UBICACIÓN ================= -->     
+
         <h2 class="titulo-seccion">Dónde encontrarnos</h2>
         <p class="descripcion-seccion">
             Visitá nuestro local de SpeedSport en Palermo.
@@ -181,7 +226,7 @@
               <li><i class="fa-solid fa-clock"></i> Lunes a sabados de 9 a 20 hs.</li>
             </ul>
 
-            <h3>Telefonos</h3>
+            <h3>Teléfonos</h3>
             <ul>
               <li><i class="fa-solid fa-phone"></i> Ventas: <a href="tel:+541143527000">+54 11 4352-7000</a></li>
               <li><i class="fa-solid fa-headset"></i> Posventa: <a href="tel:+541143527020">+54 11 4352-7020</a></li>
@@ -221,6 +266,7 @@
 
     <!-- ==================== FOOTER ==================== -->
     <footer>
+      
       <div class="contenedor footer-columnas">
 
         <!-- Columna 1: sobre la tienda -->

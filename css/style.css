@@ -36,11 +36,7 @@
     max-width: 180px;
     height: auto;
   }
-
-  /* .logo span {
-    color: #FFD34D;          /* pintamos solo una parte del nombre 
-  }
-  */
+ 
   /* ---------------MENU------------------- */
 
   /* El menu tambien es flex: los <li> quedan en fila */
@@ -65,9 +61,7 @@
     margin-right: 5px;
   }
 
-  /* ============================================================
-     3) HERO (banner de bienvenida)
-     ============================================================ */
+  /* ========HERO (banner de bienvenida)=========================== */
   .hero {
   
         background: linear-gradient(
@@ -128,12 +122,12 @@
 
   .titulo-seccion {
     text-align: center;
-    margin: 50px 0 310px;
+    margin: 50px 0 20px;
     font-size: 30px;
   }
-  .descripcion-seccion {
+  .descripcion-seccion {    
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 30px;  
     color: #666;
   }
   /* --------------GRILLA------------------ */
@@ -214,9 +208,7 @@
     background:#ffcc00;
     color: #111;
   }
-  /* =========================================================
-   OFERTAS
-   ========================================================= */
+  /* =================OFERTAS======================== */
 
   .ofertas {
       background: #ffcc00;
@@ -245,9 +237,7 @@
   .boton-claro:hover {
       background: #333;
   }
-  /* =========================================================
-    CONTACTO
-    ========================================================= */
+  /* =====================CONTACTO===================== */
 
   .contacto {
       padding-bottom: 30px;
@@ -262,18 +252,13 @@
 
   .datos-contacto {
       flex: 1 1 320px;
-
       background: white;
-
       border: 1px solid #ddd;
-
       border-radius: 8px;
-
       padding: 25px;
   }
   .datos-contacto h3 {
     font-size: 21px;
-
     margin-bottom: 20px;
   }
 
@@ -287,19 +272,16 @@
 
   .datos-contacto li i {
       color: #111;
-
       width: 25px;
   }
 
   .datos-contacto a {
       color: #222;
-
       text-decoration: none;
   }
 
   .datos-contacto a:hover {
       color: #777;
-
       text-decoration: underline;
   }
   /* MAPA */
@@ -327,10 +309,7 @@
       display: block;
   }
 
-
-  /* =========================================================
-    CARRITO
-    ========================================================= */
+  /* =================== CARRITO============================ */
 
   .carrito {
       background: white;
@@ -362,36 +341,100 @@
       margin-bottom: 20px;
 
       color: #666;
+  }  
+/* ================= FORMULARIO DE CONTACTO ================= */
+  .formulario-contacto {
+      width: 100%;
+      max-width: 100%;
+      margin: 30px auto 60px;
+      padding: 35px;
+      background: rgba(255, 255, 255, 0.832);  
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 
+  .formulario-contacto h3 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 25px;
+      color: #111;
+  }
 
-  /* ============================================================
-     5) FOOTER
-     Otra vez flex: tres columnas que se acomodan solas.
-     ============================================================ */
+  .formulario-contacto form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .campo-formulario {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 5px;
+  }
+
+  .campo-formulario label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #222;
+  }
+
+  .campo-formulario input,
+  .campo-formulario textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: inherit;
+      font-size: 16px;
+      box-sizing: border-box;
+      transition: 0.3s;
+  }
+
+  .campo-formulario input:focus,
+  .campo-formulario textarea:focus {
+      outline: none;
+      border-color: #ffcc00;
+      box-shadow: 0 0 5px rgba(255, 204, 0, 0.4);
+  }
+
+  .campo-formulario textarea {
+      resize: vertical;
+      min-height: 130px;
+  }
+
+  .formulario-contacto button {
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+  }
+
+  .formulario-contacto button:hover {
+      opacity: 0.85;
+  }
+  /* ================== FOOTER==================== */
   footer {
     background: #111;
     color: #ddd;
     padding: 45px 0 20px;
   }
-
   .footer-columnas {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 30px;
   }
-
   .columna {
     flex: 1 1 250px;          /* crece, se achica, base 250px */
   }
-
   .columna h4 {
     color: white;
     font-size: 18px;
     margin-bottom: 12px;
   }
-
   .columna ul {
     list-style: none;
   }
@@ -430,46 +473,32 @@
       font-size: 14px;
   }
 
-/* =========================================================
-   RESPONSIVE
-   ========================================================= */
-
+/* ==========RESPONSIVE============== */
   @media (max-width: 768px) {
-
       .barra-nav {
           justify-content: center;
       }
-
       .menu {
           justify-content: center;
           gap: 15px;
       }
-
       .hero {
           padding: 80px 20px;
       }
-
       .hero h1 {
           font-size: 34px;
       }
-
       .hero p {
           font-size: 17px;
       }
-
   }
-
-
   @media (max-width: 480px) {
 
       .menu {
           flex-direction: column;
-
           align-items: center;
-
           gap: 10px;
       }
-
       .hero h1 {
           font-size: 28px;
       }
@@ -481,83 +510,12 @@
       .card {
           flex-basis: 100%;
       }
-
+  }
+  .formulario-contacto {
+      padding: 20px 15px;
+      margin: 25px auto 40px;
   }
 
-  
-
-  /* ============================================================
-     6) SECCION DE CONTACTO
-     Otro flex: datos a un lado y el mapa al otro.
-     Con flex-wrap, en celular el mapa baja abajo de los datos.
-     ============================================================ 
-  .bloque-contacto {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-    align-items: stretch;
+  .formulario-contacto h3 {
+      font-size: 21px;
   }
-
-  .datos-contacto {
-    flex: 1 1 320px;          /* crece, se achica, base 320px 
-    background: white;
-    border: 1px solid #E0E0E0;
-    border-radius: 8px;
-    padding: 25px;
-  }
-
-  .datos-contacto h3 {
-    font-size: 18px;
-    color: #1F6F66;
-    margin-bottom: 10px;
-  }
-
-  .datos-contacto ul {
-    list-style: none;
-    margin-bottom: 25px;
-  }
-
-  .datos-contacto li {
-    padding: 6px 0;
-  }
-
-  /* Los iconos quedan todos alineados a la misma distancia 
-  .datos-contacto li i {
-    color: #2F8F83;
-    width: 22px;
-  }
-
-  .datos-contacto a {
-    color: #222;
-    text-decoration: none;
-  }
-
-  .datos-contacto a:hover {
-    color: #2F8F83;
-    text-decoration: underline;
-  }
-
-  .nota {
-    font-size: 13px;
-    color: #777;
-  }
-
-  /* El mapa: el iframe ocupa todo el ancho de su columna 
-  .mapa {
-    flex: 1 1 420px;
-    min-height: 340px;
-    border-radius: 8px;
-    overflow: hidden;         /* recorta el mapa a las esquinas redondeadas 
-
-     border: 1px solid #E0E0E0;
-  }
-
-  .mapa iframe {
-    width: 100%;
-    height: 100%;
-    min-height: 340px;
-    border: 0;                /* saca el borde gris que trae el iframe 
-
-     display: block;
-  }
-     */
