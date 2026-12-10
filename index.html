@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keyswords" content="indumentaria deportiva, remeras deportivas, calzado deportivo, zapatillas">
+    <meta name="keywords" content="indumentaria deportiva, remeras deportivas, calzado deportivo, zapatillas">
     <meta name="description" content="Descubre en Speed Sport la mejor variedad en remeras y zapatillas deportivas. Calidad, estilo y comodidad para tu entrenamiento. ¡Compra online al mejor precio!">
     <link rel="icon" href="./templates/favicon.ico">
     <!-- Font Awesone-->
@@ -17,20 +17,21 @@
     <header>
         <div class="contenedor barra-nav">
             <div class="logo">
-              <a href="#">
-                <img src="./templates/logo.png" alt="Logo Speed Sport" width=180>
+              <a href=""index.html" aria-label="Ir al inicio">
+                 <img src="./templates/logo.png" alt="Logo Speed Sport" width="180">
               </a>
             </div>
             <nav>
                 <ul class="menu">
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#productos">Productos</a></li>
-                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>                    
                     <li><a href="#contacto">Contacto</a></li>
+                    
                     <li>
-                      <a href="#carrito">
-                        <i class="fa-solid fa-cart-shopping"></i>
+                      <a href="fincompra.html" class="icono-carrito">
+                        <i class="fa-solid fa-cart-shopping"></i> 
                         Carrito
+                        <span id="contador-carrito" class="contador">0</span>
                       </a>
                     </li>               
                 </ul>
@@ -61,110 +62,9 @@
         <P class="descripcion-seccion">
             Descubrí nuestra colección de ropa y accesorios deportivos
         </P>
-
-        <div class="grilla-productos">
-            <!-- ================producto 1 ======================================-->
-            <article class="card">
-                <img src="https://placehold.co/500x400/222222/FFFFFF?text=Remera+Deportiva"
-                         alt="Remera deportiva negra">
-                <div class="card-info">
-                    <span class="categoria">Remeras</span>
-                    <h3>Remera Sport Black</h3>
-                    <p>Remera deportiva liviana y cómoda,
-                       ideal para entrenamiento.
-                    </p>
-                    <span class="precio">$20.000</span>
-                    <button><i class="fa-solid fa-cart-plus"></i>
-                            Agregar al carrito
-                    </button>
-                </div>
-            </article>
-            <!-- PRODUCTO 2 -->
-            <article class="card">
-              <img src="https://placehold.co/500x400/333333/FFFFFF?text=Buzo+Deportivo"     
-                         alt="Buzo deportivo con capucha">
-
-              <div class="card-info">
-                <span class="categoria">Buzos</span>
-                <h3>Buzo Sport hoodie</h3>
-                <p>
-                    Buzo con capucha confeccionado
-                    en tela abrigada y confortable.
-                </p>
-                <span class="precio">$42.500</span>
-                <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
-              </div>
-            </article>
-
-            <!--PRODUCTO 3 -->
-            <article class="card">
-              <img src="https://placehold.co/500x400/555555/FFFFFF?text=Pantalon+Deportivo"
-                         alt="Pantalón deportivo">
-              <div class="card-info">
-                <span class="categoria">Pantalones</span>
-                <h3>Pantalón Training</h3>
-                <p>Pantalón deportivo cómodo y flexible,
-                   ideal para entrenamiento.
-                </p>
-                <span class="precio">$60.000</span>
-                <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
-              </div>
-            </article>
-            <!-- PRODUCTO 4 -->
-            <article class="card">
-              <img src="https://placehold.co/500x400/777777/FFFFFF?text=Campera+Deportiva""
-                       alt="Campera deportiva">
-              <div class="card-info">
-                <span class="categoria">Camperas</span>
-                <h3>Campera Wind Sport</h3>
-                <p> Campera liviana cortaviento,
-                    ideal para actividades al aire libre. 
-                </p>
-                <span class="precio">$99.900</span>
-                <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
-              </div>
-            </article>
-
-            <!-- PRODUCTO 5 -->
-            <article class="card">
-              <img src="https://placehold.co/500x400/444444/FFFFFF?text=Zapatillas"" 
-                        alt="Zapatillas deportivas">
-              <div class="card-info">
-                <span class="categoria">Calzado</span>
-                <h3>Zapatillas Speed Run</h3>
-                <p>Zapatillas deportivas con suela
-                   antideslizante y gran comodidad. Del 36 al 45.</p>
-                <span class="precio">$125.000</span>
-                <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
-              </div>
-            </article>
-
-            <!-- PRODUCTO 6 -->
-            <article class="card">
-              <img src="https://placehold.co/500x400/666666/FFFFFF?text=Gorra"
-                         alt="Gorra deportiva">
-              <div class="card-info">
-                <span class="categoria">Accesorios</span>
-                <h3>Gorra SpeedSport</h3>
-                <p> Gorra deportiva con cierre regulable
-                    y diseño exclusivo.</p>
-                <span class="precio">$50.000</span>
-                <button><i class="fa-solid fa-cart-plus"></i> Agregar al carrito</button>
-              </div>
-            </article>
-
-        </div>
+        <div id="grilla-productos" class="grilla-productos"></div>
      </section>
-       <!-- ================= OFERTAS ================= -->
-    <section id="ofertas" class="ofertas">
-        <div class="contenedor">
-              <h2>Ofertas especiales</h2>
-              <p>Aprovechá nuestras promociones de temporada.</p>
-              <a href="#productos" class="boton boton-claro">
-                    Ver ofertas
-              </a>
-        </div>
-    </section>
+      
 
   <!-- Seccion de contacto:  -->
       <section id="contacto" class="contenedor contacto">
@@ -230,7 +130,7 @@
             <ul>
               <li><i class="fa-solid fa-phone"></i> Ventas: <a href="tel:+541143527000">+54 11 4352-7000</a></li>
               <li><i class="fa-solid fa-headset"></i> Posventa: <a href="tel:+541143527020">+54 11 4352-7020</a></li>
-              <li><i class="fa-brands fa-whatsapp"></i> WhatsApp: <a href="tel:+5491164990581">+54 9 11 6499-0581</a></li>
+              <li><i class="fa-brands fa-whatsapp"></i> WhatsApp: <a href="https://wa.me/5491164990581">+54 9 11 6499-0581</a></li>
               <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@speedsport.com.ar">info@speedsport.com.ar</a></li>
             </ul>
             <p class="nota">* Datos de contacto ficticios, solo de ejemplo.</p>
@@ -238,30 +138,21 @@
 
           <!-- Columna del mapa: iframe de Google Maps  -->
           <div class="mapa">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3284.837981640611!2d-58.4217104!3d-34.5829659!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb58230f1bdf1%3A0x6bbc1daa00d00953!2sAv.%20Sta.%20Fe%204087%2C%20C1425BHO%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1791333002368!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-              title="Mapa de Buenos Aires"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3284.837981640611!2d-58.4217104!3d-34.5829659!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb58230f1bdf1%3A0x6bbc1daa00d00953!2sAv.%20Sta.%20Fe%204087%2C%20C1425BHO%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1791333002368!5m2!1ses-419!2sar"
+                width="100%"
+                height="300"
+                style="border:0;"
+                title="Ubicación de SpeedSport Palermo"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
           </div>
 
         </div>
       </section>
-      <!-- ================= CARRITO ================= -->
-        <section id="carrito" class="carrito">
-            <div class="contenedor">
-                <h2 class="titulo-seccion">Tu carrito</h2>
-                <div class="carrito-vacio">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    <p>
-                        Tu carrito está vacío.
-                    </p>
-                    <a href="#productos" class="boton">
-                        Seguir comprando
-                    </a>
-                </div>
-            </div>
-        </section>
+      
     </main>
 
     <!-- ==================== FOOTER ==================== -->
@@ -304,7 +195,13 @@
 
       <p class="copyright">&copy; 2026 SpeedSport - Tienda de ropa deportiva</p>
     </footer>
+<!-- SweetAlert2: libreria para mostrar alertas lindas -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
 
+<!-- El orden importa: primero los datos, despues las funciones -->
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/index.js"></script>
 </body>
 </html>
 
